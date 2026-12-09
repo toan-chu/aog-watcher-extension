@@ -3,7 +3,7 @@ Mạch: V5 - AOG Watcher 5.0
 Nối tiếp: V5-04
 Người làm: claude
 Người soát: codex
-Trạng thái: chờ-soát
+Trạng thái: đóng-đạt
 Vòng: 1/2
 
 ## ĐỀ BÀI
@@ -149,3 +149,9 @@ Failure: file PnP bản 1.1 dừng ngay ở bảng đầu tiên vì claude giả
 Báo lỗi giả: không
 Lessons: lệnh PnP tra một thứ chưa tồn tại thì ném lỗi; luôn bọc try/catch như các file PnP sẵn có của user.
 -- claude - 2026-11-10 08:22 UTC
+
+### 2026-12-09
+Failure: không. Phần mã đã được codex soát ĐẠT ngày 2026-11-10. Phần KS-2..KS-7 trên hai máy thật được thay bằng việc cả team dùng bốn list trên /sites/aog với bản 5.2.0 từ 2026-11-19 theo lời user (2026-12-09). Không có ảnh chụp cho phần này. npm run check trên máy Windows của user ngày 2026-12-09: 42/42 tệp, 330/330 test.
+Báo lỗi giả: không
+Lessons: phiếu treo quá lâu sau khi sản phẩm đã chạy thật làm sổ bàn giao nói sai hiện trạng; đóng trong RF-05.
+-- claude - 2026-12-09 10:16 +0700

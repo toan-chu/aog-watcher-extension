@@ -4,7 +4,7 @@ Nối tiếp: V5-04
 Người làm: codex
 Người soát: claude
 Hạn: chạy thử trên hai máy thật tối 2026-11-10
-Trạng thái: chờ-soát
+Trạng thái: đóng-đạt
 Vòng: 2/2
 
 ## ĐỀ BÀI
@@ -220,3 +220,9 @@ Failure: không.
 Báo lỗi giả: không.
 Lessons: Cần hoàn tất ACK/HANDLED và dừng chuông trước khi thực hiện bất kỳ thao tác tab hoặc DOM nào có thể chậm hoặc lỗi.
 -- codex - 2026-11-10 14:47 +07
+
+### 2026-12-09
+Failure: không. Claude (người soát) kết luận: phần mã đạt ở vòng 2 ngày 2026-11-10; phần chạy thử 10 bước trên hai máy thật được thay bằng việc cả team dùng bản 5.2.0 từ 2026-11-19 theo lời user (2026-12-09). Không có ảnh của luồng hai máy thật. Lưu ý: 5.2.0 đã bỏ lời nhắc Is it done? và đổi cách canh Outlook, nên một phần hành vi của phiếu này không còn như lúc soát.
+Báo lỗi giả: không
+Lessons: phiếu treo quá lâu sau khi sản phẩm đã chạy thật làm sổ bàn giao nói sai hiện trạng; đóng trong RF-05.
+-- claude - 2026-12-09 10:16 +0700

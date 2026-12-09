@@ -3,7 +3,7 @@ Mạch: V5 - AOG Watcher 5.0
 Nối tiếp: V5-01
 Người làm: claude
 Người soát: codex
-Trạng thái: chờ-soát
+Trạng thái: đóng-huỷ
 Vòng: 2/2
 
 ## ĐỀ BÀI
@@ -98,3 +98,9 @@ Failure: không. Phiếu đổi sang khuôn handoff-standard v2.0 trong RF-04: t
 Báo lỗi giả: không
 Lessons: không.
 -- claude - 2026-10-28 10:56 UTC+7
+
+### 2026-12-09
+Failure: không. Đóng theo quyết định của user ngày 2026-12-09 (RF-05). Popup đã được làm lại nhiều lần sau phiếu này (V5-03, V5-06, 5.2.0) và team dùng thật từ 2026-11-19. Phiếu chưa từng có bên soát nên huỷ phần soát còn treo; câu hỏi nền trắng có chói không không còn treo vì team đã dùng hằng đêm.
+Báo lỗi giả: không
+Lessons: phiếu treo quá lâu sau khi sản phẩm đã chạy thật làm sổ bàn giao nói sai hiện trạng; đóng trong RF-05.
+-- claude - 2026-12-09 10:16 +0700

@@ -3,7 +3,7 @@ Mạch: RF - đưa repo về chuẩn handoff
 Nối tiếp: RF-03
 Người làm: claude
 Người soát: codex
-Trạng thái: chờ-soát
+Trạng thái: đóng-huỷ
 Vòng: 1/2
 
 ## ĐỀ BÀI
@@ -109,3 +109,9 @@ Failure: không.
 Báo lỗi giả: không
 Lessons: không.
 -- claude - 2026-10-28 10:56 UTC+7
+
+### 2026-12-09
+Failure: không. Đóng theo quyết định của user ngày 2026-12-09 (RF-05). Phòng bàn giao v2.0 do phiếu này dựng đã được dùng từ 2026-10-28 tới nay; phiếu chưa từng có bên soát nên huỷ phần soát còn treo, không ghi đạt.
+Báo lỗi giả: không
+Lessons: phiếu treo quá lâu sau khi sản phẩm đã chạy thật làm sổ bàn giao nói sai hiện trạng; đóng trong RF-05.
+-- claude - 2026-12-09 10:16 +0700

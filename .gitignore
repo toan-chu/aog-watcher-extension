@@ -7,3 +7,6 @@ coverage/
 # Exported SharePoint logs contain customer emails and subjects: never commit them (public repo)
 handoff/docs/AOG_Log_*
 output/
+
+# Spreadsheets from the team (feedback, exports) stay on the local machine only (public repo)
+handoff/docs/*.xlsx
